@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cost-Efficient RAG Application
 
 Production-quality implementation for Problem 1 of the Gen AI / Applied AI-ML Engineering take-home assignment.
@@ -135,3 +136,7 @@ Invoke-RestMethod -Method Post http://localhost:8000/api/v1/query `
 ChromaDB is lightweight, local-first, persistent, and simple to operate without managed infrastructure. That makes it cost-efficient for a take-home RAG system while still supporting metadata storage, metadata filtering, duplicate-safe IDs, and Top-K similarity search.
 
 It integrates cleanly with sentence-transformers and FastAPI, and it can be swapped later behind the vector store service if the application needs a managed vector database.
+=======
+# GENAI-ASSIGNMENT
+Cost-Efficient RAG Application built with FastAPI, ChromaDB, Sentence Transformers, and OpenAI. Supports PDF ingestion, semantic retrieval, grounded question answering with citations, configurable chunking, and low-cost vector search.
+>>>>>>> 5304125bd40b8001681d6ccb61bee7ef859ac697
